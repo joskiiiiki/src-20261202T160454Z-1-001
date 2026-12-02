@@ -1,0 +1,22 @@
+[project]
+name = "kronos-oneshot"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "torch",
+  "numpy",
+  "pandas",
+  "pyarrow",
+  "attrs",
+  "rich",
+  "tqdm",
+  "einops",
+  "huggingface-hub",
+  "safetensors",
+  "scipy",
+  "scikit-learn",
+  "matplotlib",
+]
+
+[tool.uv]
+package = false
